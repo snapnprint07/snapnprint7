@@ -1,109 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Snap N Print</title>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
-  <style>
-    * {margin: 0; padding: 0; box-sizing: border-box;}
-    body {font-family: 'Montserrat', sans-serif; line-height: 1.6; color: #333; background: #fff;}
-    header {position: sticky; top: 0; background: #fff; padding: 10px 20px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.05); z-index: 100;}
-    header img {height: 40px;}
-    nav a {margin-left: 20px; text-decoration: none; color: #333; font-weight: 500;}
-    nav a:hover {color: #f4b400;}
-    section {padding: 50px 20px; max-width: 1100px; margin: auto;}
-    .hero {text-align: center; padding: 80px 20px;}
-    .hero h1 {font-size: 2.5rem; margin-bottom: 10px;}
-    .hero p {font-size: 1.2rem; margin-bottom: 20px;}
-    .btn {display: inline-block; padding: 12px 25px; background: #f4b400; color: #fff; border-radius: 4px; text-decoration: none; font-weight: 600;}
-    .btn:hover {background: #e0a800;}
-    .services {display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; text-align: center;}
-    .services div {padding: 20px; border: 1px solid #eee; border-radius: 6px; background: #fafafa;}
-    .portfolio {display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px;}
-    .portfolio img {width: 100%; border-radius: 6px;}
-    .contact {text-align: center;}
-    .contact p {margin: 10px 0;}
-    footer {background: #222; color: #fff; text-align: center; padding: 15px; font-size: 0.9rem;}
-    /* Fixed order button on mobile */
-    @media (max-width: 768px) {
-      .order-fixed {
-        position: fixed;
-        bottom: 15px;
-        right: 15px;
-        background: #f4b400;
-        color: white;
-        padding: 12px 20px;
-        border-radius: 50px;
-        text-decoration: none;
-        font-weight: 600;
-        box-shadow: 0 4px 6px rgba(0,0,0,0.2);
-      }
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Snap N Print</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background-color: #ffffff;
+        color: #333;
     }
-  </style>
+    header {
+        text-align: center;
+        padding: 2rem 1rem;
+        background: linear-gradient(135deg, #004aad, #007bff);
+        color: white;
+    }
+    header img {
+        max-width: 180px;
+        height: auto;
+    }
+    header h1 {
+        margin-top: 1rem;
+        font-size: 2rem;
+    }
+    section {
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+    .services {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        max-width: 600px;
+        margin: auto;
+    }
+    .service-item {
+        background-color: #f8f9fa;
+        padding: 1rem;
+        border-radius: 8px;
+        border-left: 5px solid #ffc107;
+        text-align: left;
+    }
+    .cta-btn {
+        display: inline-block;
+        margin-top: 2rem;
+        background-color: #ffc107;
+        color: #004aad;
+        padding: 0.75rem 2rem;
+        border-radius: 30px;
+        font-weight: bold;
+        text-decoration: none;
+        transition: background 0.3s ease;
+    }
+    .cta-btn:hover {
+        background-color: #e0a800;
+    }
+    footer {
+        background-color: #004aad;
+        color: white;
+        padding: 1rem;
+        text-align: center;
+    }
+    footer a {
+        color: #ffc107;
+        text-decoration: none;
+        font-weight: bold;
+    }
+</style>
 </head>
 <body>
-  <header>
-    <img src="logo_compressed.jpg" alt="Snap N Print Logo" />
-    <nav>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#portfolio">Portfolio</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
 
-  <section class="hero">
+<header>
+    <img src="logo.jpg" alt="Snap N Print Logo" />
     <h1>Snap N Print</h1>
-    <p>Think it. Ink it.</p>
-    <a href="https://wa.me/917851095456?text=Hello%20Snap%20N%20Print%2C%20I%20want%20to%20place%20an%20order." class="btn">Order Now</a>
-  </section>
+    <p>Your One-Stop Printing Solution</p>
+</header>
 
-  <section id="about">
-    <h2>About Us</h2>
-    <p>At Snap N Print, we bring your ideas to life with high-quality printing solutions. From PVC cards to vibrant color prints, we deliver excellence right to your doorstep — quickly and reliably.</p>
-  </section>
-
-  <section id="services">
+<section>
     <h2>Our Services</h2>
     <div class="services">
-      <div>
-        <h3>Color Printing</h3>
-        <p>Sharp, vivid prints for all your personal and business needs.</p>
-      </div>
-      <div>
-        <h3>PVC ID Card Printing</h3>
-        <p>Durable, professional PVC cards for employees, events, and more.</p>
-      </div>
-      <div>
-        <h3>Doorstep Delivery</h3>
-        <p>Fast and free delivery within our local area — prints at your convenience.</p>
-      </div>
+        <div class="service-item">📄 Color & B/W Printing</div>
+        <div class="service-item">🖼️ Custom Photo Printing</div>
+        <div class="service-item">💳 PVC Card Printing</div>
+        <div class="service-item">📦 Bulk & Corporate Orders</div>
     </div>
-  </section>
+    <a href="https://wa.me/919999999999" class="cta-btn" target="_blank">Order on WhatsApp</a>
+</section>
 
-  <section id="portfolio">
-    <h2>Portfolio</h2>
-    <div class="portfolio">
-      <img src="https://via.placeholder.com/400x300?text=Color+Print+Sample" alt="Sample Work 1">
-      <img src="https://via.placeholder.com/400x300?text=PVC+Card+Sample" alt="Sample Work 2">
-      <img src="https://via.placeholder.com/400x300?text=Poster+Sample" alt="Sample Work 3">
-      <img src="https://via.placeholder.com/400x300?text=Flyer+Sample" alt="Sample Work 4">
-    </div>
-  </section>
+<footer>
+    <p>Follow us on <a href="https://www.instagram.com/snap_n_print25" target="_blank">Instagram</a></p>
+</footer>
 
-  <section id="contact" class="contact">
-    <h2>Contact Us</h2>
-    <p><strong>WhatsApp:</strong> <a href="https://wa.me/917851095456" target="_blank">+91 7851095456</a></p>
-    <p><strong>Email:</strong> <a href="mailto:snapnprint07@gmail.com">snapnprint07@gmail.com</a></p>
-    <p><strong>Instagram:</strong> <a href="https://www.instagram.com/snap_n_print25" target="_blank">@snap_n_print25</a></p>
-    <p><strong>Location:</strong> New RTO, Udaipur</p>
-  </section>
-
-  <footer>
-    <p>&copy; 2025 Snap N Print. All rights reserved.</p>
-  </footer>
-
-  <a href="https://wa.me/917851095456?text=Hello%20Snap%20N%20Print%2C%20I%20want%20to%20place%20an%20order." class="order-fixed">Order Now</a>
 </body>
 </html>
